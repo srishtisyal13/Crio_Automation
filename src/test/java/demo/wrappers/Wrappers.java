@@ -16,4 +16,12 @@ public class Wrappers {
     /*
      * Write your selenium wrappers here
      */
+
+    public void sendKeysToInputBox(String keys,WebElement element){
+        element.click();
+        element.sendKeys(keys);        
+    }
+     public void clickBtn(WebElement element){
+        element.click();
+    }
 }
